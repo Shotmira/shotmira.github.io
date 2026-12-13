@@ -286,3 +286,8 @@ html[lang="ja"] h1, html[lang="ja"] h2 { word-break: auto-phrase; text-wrap: bal
 .vox-wave i:nth-child(7) { height: 10px; animation-delay: -0.78s; }
 @media (max-width: 420px) { .vox-wave { display: none; } }
 @media (prefers-reduced-motion: reduce) { .vox:hover .vox-wave i { animation: none; } }
+
+.os { width: 15px; height: 15px; fill: currentColor; flex: none; }
+.aktionen .soon { display: inline-flex; align-items: center; gap: 8px; border: 0; padding: 0 4px; font-size: 14px; }
+.stores { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 26px 0 0; padding: 0; }
+.stores li { display: inline-flex; align-items: center; gap: 8px; border: 1px solid #3a3420; border-radius: 99px; padding: 8px 16px; font-size: 14px; font-weight: 700; }
